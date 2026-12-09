@@ -14,7 +14,7 @@
         "source": "github",
         "repo": "miteshpatel13/engineering-mentor"
       },
-      "description": "Production engineering standards, skills, agents, SOPs, security, testing, architecture, and development governance."
+      "description": "Technology-independent engineering governance: standards, review skills, agents, SOPs, security, testing, architecture, and development governance. Works standalone; consults stack specialists such as node-mentor when installed."
     },
     {
       "name": "node-mentor",
@@ -22,7 +22,7 @@
         "source": "github",
         "repo": "miteshpatel13/node-mentor"
       },
-      "description": "Node.js + TypeScript workflows for Express and NestJS: lint/format on edit, typecheck and related Jest tests before Claude finishes, destructive-command guards, and skills for endpoints, debugging, dependency upgrades, and a quality gate."
+      "description": "Node.js + TypeScript expertise for Express and NestJS: the complete official NestJS docs (v12 and v11, pinned and searchable), NestJS skills for architecture, security, TypeORM/MySQL, Redis/BullMQ, real-time and production, lint/format and typecheck/test hooks, destructive-command guards, and a quality gate. Works standalone; complements engineering-mentor."
     }
   ]
 }

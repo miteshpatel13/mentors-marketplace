@@ -4,8 +4,8 @@ A [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugins/host-
 
 | Plugin | Source | Description |
 |---|---|---|
-| `engineering-mentor` | [miteshpatel13/engineering-mentor](https://github.com/miteshpatel13/engineering-mentor) | Production engineering standards, skills, agents, SOPs, security, testing, architecture, and development governance. |
-| `node-mentor` | [miteshpatel13/node-mentor](https://github.com/miteshpatel13/node-mentor) | Node.js + TypeScript workflows for Express and NestJS: lint/format on edit, typecheck and related Jest tests before Claude finishes, destructive-command guards, and skills for endpoints, debugging, dependency upgrades, and a quality gate. Depends on `engineering-mentor`. |
+| `engineering-mentor` | [miteshpatel13/engineering-mentor](https://github.com/miteshpatel13/engineering-mentor) | Technology-independent engineering governance: standards, review skills, agents, SOPs, security, testing, architecture, and development governance. Works standalone; consults stack specialists such as node-mentor when installed. |
+| `node-mentor` | [miteshpatel13/node-mentor](https://github.com/miteshpatel13/node-mentor) | Node.js + TypeScript expertise for Express and NestJS: the complete official NestJS docs (v12 and v11, pinned and searchable), NestJS skills for architecture, security, TypeORM/MySQL, Redis/BullMQ, real-time and production, lint/format and typecheck/test hooks, destructive-command guards, and a quality gate. Works standalone; complements engineering-mentor. |
 
 ## Install
 
@@ -16,6 +16,8 @@ In a Claude Code session:
 /plugin install engineering-mentor@mentors-marketplace
 /plugin install node-mentor@mentors-marketplace     # optional, for Node.js/TypeScript services
 ```
+
+The two plugins are independent: install either one alone, or both. Together, Engineering Mentor supplies engineering governance and reviews and Node Mentor supplies Node.js/NestJS implementation expertise. Since node-mentor 0.4.0, installing node-mentor no longer installs engineering-mentor automatically.
 
 Or from a shell:
 
@@ -34,6 +36,7 @@ A plugin's `version` in its own `.claude-plugin/plugin.json` decides when users 
 ```bash
 claude plugin marketplace update mentors-marketplace
 claude plugin update engineering-mentor@mentors-marketplace
+claude plugin update node-mentor@mentors-marketplace
 ```
 
 ## Maintaining the catalog
