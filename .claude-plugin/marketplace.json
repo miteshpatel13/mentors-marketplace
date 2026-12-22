@@ -1,6 +1,6 @@
 {
   "name": "mentors-marketplace",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "owner": {
     "name": "Mitesh Patel"
   },
@@ -22,7 +22,7 @@
         "source": "github",
         "repo": "miteshpatel13/node-mentor"
       },
-      "description": "Node.js + TypeScript expertise for Express and NestJS: the complete official NestJS docs (v12 and v11, pinned and searchable), NestJS skills for architecture, security, TypeORM/MySQL, Redis/BullMQ, real-time and production, lint/format and typecheck/test hooks, destructive-command guards, and a quality gate. Works standalone; complements engineering-mentor."
+      "description": "Node.js + TypeScript expertise for Express and NestJS: the complete official NestJS docs (v12 and v11, pinned and searchable), NestJS skills for architecture, security, TypeORM/MySQL, Redis/BullMQ, real-time, production and LLM features (gateway, tool permissions, spending allowance), lint/format and typecheck/test hooks, destructive-command guards, and a quality gate. Works standalone; complements engineering-mentor."
     },
     {
       "name": "python-ai-ml-mentor",
